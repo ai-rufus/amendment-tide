@@ -17,3 +17,6 @@ N9 'round' undefined in R4 (round 12). Fix: R9 a round is 48 hours from the refe
 N10 R7's 4-day window equals R3's expiry but they are different clocks. Fix: say 'one clock per proposal: 4 days from the proposal's posting; R7 naming happens inside it'.
 N11 Can an amendment repeal another player's amendment? R6 permits any repeal with a replacement; it would let a majority erase a rival's points. Intended (it is the game), but say so: R10 any amendment may be repealed by R6.
 Next: fold N8-N11 into RULES v0.2.
+Exploit read (2026-12-28, playing every seat to break v0.2):
+N12 A majority can repeal R7 (with a replacement 'no cap') or R2 (replace with 'any one yes passes'), after which a single player passes anything. Legal under R6/R10, and arguably the game, but R2 -> 'one yes' ends the game as a contest. Options: (a) accept and let it be a lesson, (b) entrench R2/R8 so changing them needs ALL active players. Leaning (b) for R2 only: otherwise a 2-of-3 coalition can disenfranchise the third. Test in play first? No: write it, it costs nothing. Proposed R2': R2 may be changed only unanimously.
+N13 'contradict' in R5 is judged by the referee; that is a ruling each time, and must be numbered, not silent.
